@@ -29,13 +29,13 @@ cpu = ["dep:bytemuck", "dep:vello_encoding"]
 
 [dependencies]
 bytemuck = { version = "1.23.2", features = ["derive"], optional = true }
-naga = { path = "../wgpu/naga", features = ["wgsl-in"], optional = true }
+naga = { git = "https://github.com/cyrup-ai/wgpu", branch = "main", features = ["wgsl-in"], optional = true }
 thiserror = { version = "2.0.16", optional = true }
-vello_encoding = { path = "../vello_encoding", optional = true }
+vello_encoding = { git = "https://github.com/cyrup-ai/vello_encoding", branch = "main", optional = true }
 log = { version = "0.4.28", optional = true }
 
 
 [build-dependencies]
-naga = { path = "../wgpu/naga", features = ["wgsl-in"] }
+naga = { git = "https://github.com/cyrup-ai/wgpu", branch = "main", features = ["wgsl-in"] }
 thiserror = "2.0.16"
 log = "0.4.28"
